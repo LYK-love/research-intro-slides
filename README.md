@@ -68,6 +68,6 @@ GitHub Actions checks formatting, builds, and tests navigation, offline layout, 
 
 ## License and attribution
 
-Project code is MIT licensed. The embedded Jost and JetBrains Mono fonts retain their SIL Open Font License; license texts are in `licenses/`. The presentation was created using [Frontend Slides](https://github.com/zarazhangrui/frontend-slides), with the Monochrome / Ivory Ledger design direction. See [third-party notices](docs/third-party.md).
+Project code is licensed under MITNC-1.0. The embedded Jost and JetBrains Mono fonts retain their SIL Open Font License; license texts are in `licenses/`. The presentation was created using [Frontend Slides](https://github.com/zarazhangrui/frontend-slides), with the Monochrome / Ivory Ledger design direction. See [third-party notices](docs/third-party.md).
 
 This project was written collaboratively by humans and AI.
